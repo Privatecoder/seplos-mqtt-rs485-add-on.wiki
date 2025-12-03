@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Q: I am running multiple packs, however the master cannot be read and I get errors like:
+## Q: I am running multiple packs, however the master cannot be read and I get errors
 ```
 2025-11-28 11:24:27 DEBUG:SeplosBMS:Frame has hex only: OK
 2025-11-28 11:24:27 DEBUG:SeplosBMS:Frame length mismatch - expected: 98, got: 64
